@@ -1,8 +1,8 @@
 {
- "date": "2026-11-26",
- "p_high": 0.3705,
- "regime": "rising",
- "ranked_by": "resilience model (rising/high volatility)",
- "india_vix": 16.84,
- "nifty_realised_vol_20d": 16.02
+ "date": "2026-11-30",
+ "p_high": 0.2809,
+ "regime": "calm",
+ "ranked_by": "120-day momentum (calm market)",
+ "india_vix": 16.16,
+ "nifty_realised_vol_20d": 17.66
 }
