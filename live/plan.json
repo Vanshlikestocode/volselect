@@ -1,5 +1,5 @@
 {
- "after_close_of": "2026-12-02",
+ "after_close_of": "2026-12-03",
  "ranked_by": "120-day momentum (calm market)",
  "regime": "calm",
  "executes": "at the open of the first session of next week, if the ranking is still the same then",
@@ -7,74 +7,62 @@
   {
    "stock": "KOTAKBANK",
    "now_pct": 0.0,
-   "target_pct": 13.61,
+   "target_pct": 13.47,
    "action": "BUY"
   },
   {
    "stock": "TRENT",
    "now_pct": 0.0,
-   "target_pct": 12.71,
+   "target_pct": 12.68,
+   "action": "BUY"
+  },
+  {
+   "stock": "HDFCBANK",
+   "now_pct": 0.0,
+   "target_pct": 10.77,
    "action": "BUY"
   },
   {
    "stock": "TECHM",
    "now_pct": 12.13,
-   "target_pct": 10.41,
+   "target_pct": 10.23,
    "action": "HOLD"
-  },
-  {
-   "stock": "HDFCBANK",
-   "now_pct": 0.0,
-   "target_pct": 10.28,
-   "action": "BUY"
   },
   {
    "stock": "ETERNAL",
    "now_pct": 0.0,
-   "target_pct": 10.01,
+   "target_pct": 10.04,
    "action": "BUY"
   },
   {
    "stock": "HCLTECH",
    "now_pct": 8.01,
-   "target_pct": 9.3,
+   "target_pct": 9.2,
    "action": "HOLD"
   },
   {
    "stock": "TCS",
    "now_pct": 0.0,
-   "target_pct": 9.12,
+   "target_pct": 9.02,
    "action": "BUY"
   },
   {
    "stock": "INDIGO",
    "now_pct": 0.0,
-   "target_pct": 8.9,
+   "target_pct": 8.97,
    "action": "BUY"
   },
   {
    "stock": "ICICIBANK",
    "now_pct": 0.0,
-   "target_pct": 7.94,
+   "target_pct": 7.95,
    "action": "BUY"
   },
   {
    "stock": "BAJFINANCE",
    "now_pct": 0.0,
-   "target_pct": 7.71,
+   "target_pct": 7.67,
    "action": "BUY"
-  },
-  {
-   "stock": "INFY",
-   "now_pct": 7.75,
-   "target_pct": 0.0,
-   "action": "SELL"
-  },
-  {
-   "stock": "HINDALCO",
-   "now_pct": 9.01,
-   "target_pct": 0.0,
-   "action": "SELL"
   },
   {
    "stock": "APOLLOHOSP",
@@ -83,8 +71,8 @@
    "action": "SELL"
   },
   {
-   "stock": "MAXHEALTH",
-   "now_pct": 8.21,
+   "stock": "INFY",
+   "now_pct": 7.75,
    "target_pct": 0.0,
    "action": "SELL"
   },
@@ -101,14 +89,26 @@
    "action": "SELL"
   },
   {
-   "stock": "NTPC",
-   "now_pct": 11.63,
+   "stock": "HINDALCO",
+   "now_pct": 9.01,
    "target_pct": 0.0,
    "action": "SELL"
   },
   {
    "stock": "NESTLEIND",
    "now_pct": 8.27,
+   "target_pct": 0.0,
+   "action": "SELL"
+  },
+  {
+   "stock": "NTPC",
+   "now_pct": 11.63,
+   "target_pct": 0.0,
+   "action": "SELL"
+  },
+  {
+   "stock": "MAXHEALTH",
+   "now_pct": 8.21,
    "target_pct": 0.0,
    "action": "SELL"
   }
