@@ -65,20 +65,14 @@
    "action": "BUY"
   },
   {
+   "stock": "NTPC",
+   "now_pct": 11.63,
+   "target_pct": 0.0,
+   "action": "SELL"
+  },
+  {
    "stock": "APOLLOHOSP",
    "now_pct": 9.36,
-   "target_pct": 0.0,
-   "action": "SELL"
-  },
-  {
-   "stock": "INFY",
-   "now_pct": 7.75,
-   "target_pct": 0.0,
-   "action": "SELL"
-  },
-  {
-   "stock": "CIPLA",
-   "now_pct": 16.27,
    "target_pct": 0.0,
    "action": "SELL"
   },
@@ -89,8 +83,14 @@
    "action": "SELL"
   },
   {
-   "stock": "HINDALCO",
-   "now_pct": 9.01,
+   "stock": "CIPLA",
+   "now_pct": 16.27,
+   "target_pct": 0.0,
+   "action": "SELL"
+  },
+  {
+   "stock": "INFY",
+   "now_pct": 7.75,
    "target_pct": 0.0,
    "action": "SELL"
   },
@@ -101,14 +101,14 @@
    "action": "SELL"
   },
   {
-   "stock": "NTPC",
-   "now_pct": 11.63,
+   "stock": "MAXHEALTH",
+   "now_pct": 8.21,
    "target_pct": 0.0,
    "action": "SELL"
   },
   {
-   "stock": "MAXHEALTH",
-   "now_pct": 8.21,
+   "stock": "HINDALCO",
+   "now_pct": 9.01,
    "target_pct": 0.0,
    "action": "SELL"
   }
