@@ -1,78 +1,78 @@
 {
- "after_close_of": "2026-12-10",
+ "after_close_of": "2026-12-11",
  "ranked_by": "120-day momentum (calm market)",
  "regime": "calm",
- "executes": "at the open of the first session of next week, if the ranking is still the same then",
+ "executes": "at the next session's open (first session of the new week)",
  "orders": [
   {
    "stock": "DRREDDY",
    "now_pct": 0.0,
-   "target_pct": 13.23,
+   "target_pct": 13.52,
    "action": "BUY"
   },
   {
    "stock": "KOTAKBANK",
    "now_pct": 13.72,
-   "target_pct": 12.51,
+   "target_pct": 12.74,
    "action": "HOLD"
   },
   {
    "stock": "INDIGO",
    "now_pct": 9.3,
-   "target_pct": 12.18,
-   "action": "HOLD"
-  },
-  {
-   "stock": "APOLLOHOSP",
-   "now_pct": 0.0,
-   "target_pct": 11.4,
-   "action": "BUY"
-  },
-  {
-   "stock": "ICICIBANK",
-   "now_pct": 8.13,
-   "target_pct": 9.41,
+   "target_pct": 12.4,
    "action": "HOLD"
   },
   {
    "stock": "BAJFINANCE",
    "now_pct": 7.61,
-   "target_pct": 9.4,
+   "target_pct": 10.23,
    "action": "HOLD"
+  },
+  {
+   "stock": "ICICIBANK",
+   "now_pct": 8.13,
+   "target_pct": 9.62,
+   "action": "HOLD"
+  },
+  {
+   "stock": "INFY",
+   "now_pct": 0.0,
+   "target_pct": 8.99,
+   "action": "BUY"
   },
   {
    "stock": "ETERNAL",
    "now_pct": 10.29,
-   "target_pct": 8.47,
+   "target_pct": 8.61,
    "action": "HOLD"
   },
   {
    "stock": "TECHM",
    "now_pct": 10.18,
-   "target_pct": 8.42,
+   "target_pct": 8.47,
    "action": "HOLD"
   },
   {
    "stock": "TCS",
    "now_pct": 9.42,
-   "target_pct": 8.09,
+   "target_pct": 8.34,
    "action": "HOLD"
   },
   {
    "stock": "HCLTECH",
    "now_pct": 8.71,
-   "target_pct": 6.89,
+   "target_pct": 7.07,
    "action": "HOLD"
-  },
-  {
-   "stock": "HDFCBANK",
-   "now_pct": 10.96,
-   "target_pct": 0.0,
-   "action": "SELL"
   },
   {
    "stock": "TRENT",
    "now_pct": 11.68,
+   "target_pct": 0.0,
+   "action": "SELL"
+  },
+  {
+   "stock": "HDFCBANK",
+   "now_pct": 10.96,
    "target_pct": 0.0,
    "action": "SELL"
   }
