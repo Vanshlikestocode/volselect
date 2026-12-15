@@ -27,3 +27,5 @@ date,portfolio,value_rs,day_return_pct,invested_pct,rebalanced_at_open,regime_us
 2026-12-10,VolSelect (regime switch),1038408.19,-0.7997,99.95,,,KOTAKBANK 13.7%; TRENT 11.7%; HDFCBANK 11.0%; ETERNAL 10.3%; TECHM 10.2%; TCS 9.4%; INDIGO 9.3%; HCLTECH 8.7%; ICICIBANK 8.1%; BAJFINANCE 7.6%,25719.45,14.52
 2026-12-11,Equal-weight NIFTY 50,1001066.4,0.0,99.7,,,all 50 stocks equally,25921.8,14.85
 2026-12-11,VolSelect (regime switch),1035500.13,0.0,99.95,,,KOTAKBANK 13.7%; TRENT 11.7%; HDFCBANK 11.0%; ETERNAL 10.3%; TECHM 10.2%; TCS 9.4%; INDIGO 9.3%; HCLTECH 8.7%; ICICIBANK 8.1%; BAJFINANCE 7.6%,25921.8,14.85
+2026-12-14,Equal-weight NIFTY 50,1007035.25,0.0288,99.7,yes,equal_weight,all 50 stocks equally,25931.5,14.97
+2026-12-14,VolSelect (regime switch),1047250.64,-0.0212,99.79,yes,momentum,KOTAKBANK 12.4%; APOLLOHOSP 11.8%; M&M 11.7%; INDIGO 11.6%; BAJFINANCE 10.0%; ICICIBANK 9.7%; ETERNAL 8.7%; TECHM 8.6%; TCS 8.4%; HCLTECH 7.1%,25931.5,14.97
