@@ -1,78 +1,84 @@
 {
- "after_close_of": "2026-12-17",
+ "after_close_of": "2026-12-18",
  "ranked_by": "120-day momentum (calm market)",
  "regime": "calm",
- "executes": "at the open of the first session of next week, if the ranking is still the same then",
+ "executes": "at the next session's open (first session of the new week)",
  "orders": [
   {
    "stock": "EICHERMOT",
    "now_pct": 0.0,
-   "target_pct": 12.71,
+   "target_pct": 17.63,
    "action": "BUY"
   },
   {
    "stock": "APOLLOHOSP",
    "now_pct": 11.79,
-   "target_pct": 12.31,
-   "action": "HOLD"
-  },
-  {
-   "stock": "M&M",
-   "now_pct": 11.68,
-   "target_pct": 12.18,
+   "target_pct": 12.82,
    "action": "HOLD"
   },
   {
    "stock": "KOTAKBANK",
    "now_pct": 12.43,
-   "target_pct": 12.09,
+   "target_pct": 12.59,
    "action": "HOLD"
   },
   {
    "stock": "SUNPHARMA",
    "now_pct": 0.0,
-   "target_pct": 10.49,
+   "target_pct": 9.53,
    "action": "BUY"
   },
   {
    "stock": "ICICIBANK",
    "now_pct": 9.72,
-   "target_pct": 9.06,
+   "target_pct": 9.09,
    "action": "HOLD"
   },
   {
    "stock": "ETERNAL",
    "now_pct": 8.73,
-   "target_pct": 8.97,
+   "target_pct": 9.07,
    "action": "HOLD"
   },
   {
    "stock": "TECHM",
    "now_pct": 8.58,
-   "target_pct": 8.18,
+   "target_pct": 8.19,
    "action": "HOLD"
   },
   {
    "stock": "TCS",
    "now_pct": 8.37,
-   "target_pct": 7.63,
+   "target_pct": 7.82,
    "action": "HOLD"
+  },
+  {
+   "stock": "BSE",
+   "now_pct": 0.0,
+   "target_pct": 6.74,
+   "action": "BUY"
   },
   {
    "stock": "HCLTECH",
    "now_pct": 7.07,
-   "target_pct": 6.39,
+   "target_pct": 6.54,
    "action": "HOLD"
   },
   {
-   "stock": "BAJFINANCE",
-   "now_pct": 9.98,
+   "stock": "M&M",
+   "now_pct": 11.68,
    "target_pct": 0.0,
    "action": "SELL"
   },
   {
    "stock": "INDIGO",
    "now_pct": 11.64,
+   "target_pct": 0.0,
+   "action": "SELL"
+  },
+  {
+   "stock": "BAJFINANCE",
+   "now_pct": 9.98,
    "target_pct": 0.0,
    "action": "SELL"
   }
