@@ -65,14 +65,14 @@
    "action": "HOLD"
   },
   {
-   "stock": "M&M",
-   "now_pct": 11.68,
+   "stock": "INDIGO",
+   "now_pct": 11.64,
    "target_pct": 0.0,
    "action": "SELL"
   },
   {
-   "stock": "INDIGO",
-   "now_pct": 11.64,
+   "stock": "M&M",
+   "now_pct": 11.68,
    "target_pct": 0.0,
    "action": "SELL"
   },
