@@ -1,84 +1,72 @@
 {
- "after_close_of": "2026-12-18",
+ "after_close_of": "2026-12-21",
  "ranked_by": "120-day momentum (calm market)",
  "regime": "calm",
- "executes": "at the next session's open (first session of the new week)",
+ "executes": "at the open of the first session of next week, if the ranking is still the same then",
  "orders": [
   {
    "stock": "EICHERMOT",
-   "now_pct": 0.0,
-   "target_pct": 17.63,
-   "action": "BUY"
-  },
-  {
-   "stock": "APOLLOHOSP",
-   "now_pct": 11.79,
-   "target_pct": 12.82,
+   "now_pct": 17.63,
+   "target_pct": 16.77,
    "action": "HOLD"
   },
   {
+   "stock": "M&M",
+   "now_pct": 0.0,
+   "target_pct": 15.78,
+   "action": "BUY"
+  },
+  {
    "stock": "KOTAKBANK",
-   "now_pct": 12.43,
-   "target_pct": 12.59,
+   "now_pct": 12.59,
+   "target_pct": 12.99,
    "action": "HOLD"
   },
   {
    "stock": "SUNPHARMA",
-   "now_pct": 0.0,
-   "target_pct": 9.53,
-   "action": "BUY"
+   "now_pct": 9.53,
+   "target_pct": 9.19,
+   "action": "HOLD"
   },
   {
    "stock": "ICICIBANK",
-   "now_pct": 9.72,
-   "target_pct": 9.09,
+   "now_pct": 9.09,
+   "target_pct": 8.88,
    "action": "HOLD"
   },
   {
    "stock": "ETERNAL",
-   "now_pct": 8.73,
-   "target_pct": 9.07,
+   "now_pct": 9.07,
+   "target_pct": 8.42,
    "action": "HOLD"
   },
   {
    "stock": "TECHM",
-   "now_pct": 8.58,
-   "target_pct": 8.19,
+   "now_pct": 8.19,
+   "target_pct": 7.81,
    "action": "HOLD"
   },
   {
    "stock": "TCS",
-   "now_pct": 8.37,
-   "target_pct": 7.82,
+   "now_pct": 7.82,
+   "target_pct": 7.47,
    "action": "HOLD"
   },
   {
    "stock": "BSE",
-   "now_pct": 0.0,
-   "target_pct": 6.74,
-   "action": "BUY"
-  },
-  {
-   "stock": "HCLTECH",
-   "now_pct": 7.07,
-   "target_pct": 6.54,
+   "now_pct": 6.74,
+   "target_pct": 6.43,
    "action": "HOLD"
   },
   {
-   "stock": "INDIGO",
-   "now_pct": 11.64,
-   "target_pct": 0.0,
-   "action": "SELL"
+   "stock": "HCLTECH",
+   "now_pct": 6.54,
+   "target_pct": 6.27,
+   "action": "HOLD"
   },
   {
-   "stock": "M&M",
-   "now_pct": 11.68,
-   "target_pct": 0.0,
-   "action": "SELL"
-  },
-  {
-   "stock": "BAJFINANCE",
-   "now_pct": 9.98,
+   "stock": "APOLLOHOSP",
+   "now_pct": 12.82,
    "target_pct": 0.0,
    "action": "SELL"
   }
