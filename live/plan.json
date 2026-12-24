@@ -1,5 +1,5 @@
 {
- "after_close_of": "2026-12-21",
+ "after_close_of": "2026-12-23",
  "ranked_by": "120-day momentum (calm market)",
  "regime": "calm",
  "executes": "at the open of the first session of next week, if the ranking is still the same then",
@@ -7,62 +7,68 @@
   {
    "stock": "EICHERMOT",
    "now_pct": 17.63,
-   "target_pct": 16.77,
+   "target_pct": 17.27,
    "action": "HOLD"
   },
   {
    "stock": "M&M",
    "now_pct": 0.0,
-   "target_pct": 15.78,
+   "target_pct": 15.5,
    "action": "BUY"
   },
   {
    "stock": "KOTAKBANK",
    "now_pct": 12.59,
-   "target_pct": 12.99,
-   "action": "HOLD"
-  },
-  {
-   "stock": "SUNPHARMA",
-   "now_pct": 9.53,
-   "target_pct": 9.19,
+   "target_pct": 13.08,
    "action": "HOLD"
   },
   {
    "stock": "ICICIBANK",
    "now_pct": 9.09,
-   "target_pct": 8.88,
+   "target_pct": 9.8,
+   "action": "HOLD"
+  },
+  {
+   "stock": "SUNPHARMA",
+   "now_pct": 9.53,
+   "target_pct": 8.89,
    "action": "HOLD"
   },
   {
    "stock": "ETERNAL",
    "now_pct": 9.07,
-   "target_pct": 8.42,
-   "action": "HOLD"
-  },
-  {
-   "stock": "TECHM",
-   "now_pct": 8.19,
-   "target_pct": 7.81,
+   "target_pct": 7.74,
    "action": "HOLD"
   },
   {
    "stock": "TCS",
    "now_pct": 7.82,
-   "target_pct": 7.47,
+   "target_pct": 7.46,
    "action": "HOLD"
   },
   {
-   "stock": "BSE",
-   "now_pct": 6.74,
-   "target_pct": 6.43,
+   "stock": "INFY",
+   "now_pct": 0.0,
+   "target_pct": 7.32,
+   "action": "BUY"
+  },
+  {
+   "stock": "TECHM",
+   "now_pct": 8.19,
+   "target_pct": 7.08,
    "action": "HOLD"
   },
   {
    "stock": "HCLTECH",
    "now_pct": 6.54,
-   "target_pct": 6.27,
+   "target_pct": 5.85,
    "action": "HOLD"
+  },
+  {
+   "stock": "BSE",
+   "now_pct": 6.74,
+   "target_pct": 0.0,
+   "action": "SELL"
   },
   {
    "stock": "APOLLOHOSP",
