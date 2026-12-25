@@ -1,51 +1,51 @@
 rank,stock,sector,stress_score,momentum_120d_pct,volatility_20d_pct,beta,in_top_10
-1,ETERNAL,Consumer Services,0.4474,46.7644,34.7898,1.0873,True
-2,HCLTECH,Information Technology,0.5845,40.4335,46.0337,0.8822,True
-3,TECHM,Information Technology,0.5572,40.3545,38.0252,0.9297,True
-4,KOTAKBANK,Financial Services,0.4674,27.7267,20.5839,0.8486,True
-5,TCS,Information Technology,0.5633,27.4624,36.0809,0.7992,True
-6,ICICIBANK,Financial Services,0.3686,19.2825,27.4753,1.2116,True
-7,EICHERMOT,Automobile and Auto Components,0.4576,18.9523,15.593,0.8622,True
-8,SUNPHARMA,Healthcare,0.5205,15.7242,30.2833,0.6112,True
-9,INFY,Information Technology,0.5231,14.8214,36.7614,0.9944,True
-10,M&M,Automobile and Auto Components,0.4283,13.1439,17.3744,1.2539,True
-11,TITAN,Consumer Durables,0.4981,10.5101,21.7413,0.6938,False
-12,APOLLOHOSP,Healthcare,0.5219,10.1763,16.005,0.4183,False
-13,BSE,Financial Services,0.4993,9.6184,44.5714,0.7759,False
-14,HDFCBANK,Financial Services,0.4433,8.6479,15.0903,1.2179,False
-15,JSWSTEEL,Metals & Mining,0.4706,8.0997,21.1639,0.8855,False
-16,BHARTIARTL,Telecommunication,0.4901,7.6988,22.2645,0.891,False
-17,CIPLA,Healthcare,0.5734,7.4003,28.411,0.4993,False
-18,BAJFINANCE,Financial Services,0.4352,7.1041,25.5252,1.4942,False
-19,TATACONSUM,Fast Moving Consumer Goods,0.4903,6.3067,25.2273,0.7059,False
-20,ULTRACEMCO,Construction Materials,0.4414,6.2632,22.0002,1.1081,False
-21,BAJAJ-AUTO,Automobile and Auto Components,0.4939,5.1616,24.6719,0.8514,False
-22,LT,Construction,0.4619,4.7109,15.6773,0.9638,False
-23,ITC,Fast Moving Consumer Goods,0.5081,4.6848,17.6153,0.9305,False
-24,SBIN,Financial Services,0.439,4.2391,27.8805,1.0049,False
-25,HDFCLIFE,Financial Services,0.4556,3.0441,20.0209,1.1096,False
-26,AXISBANK,Financial Services,0.4292,2.4462,21.2724,1.1645,False
-27,BEL,Capital Goods,0.4734,1.9881,18.9899,0.6131,False
-28,BAJAJFINSV,Financial Services,0.4775,1.5743,22.8831,1.1611,False
-29,HINDUNILVR,Fast Moving Consumer Goods,0.5006,1.2722,15.7453,1.0751,False
-30,DRREDDY,Healthcare,0.5982,1.0172,30.635,0.3689,False
-31,INDIGO,Services,0.5111,0.25,22.1685,1.2278,False
-32,GRASIM,Construction Materials,0.4968,-0.8831,24.6728,1.1197,False
-33,ADANIPORTS,Services,0.5552,-1.3148,13.901,0.5462,False
-34,HINDALCO,Metals & Mining,0.536,-1.8264,20.2592,0.8058,False
-35,MAXHEALTH,Healthcare,0.6066,-2.5379,29.8979,0.6282,False
-36,SBILIFE,Financial Services,0.5361,-2.6244,18.2007,0.7864,False
-37,TRENT,Consumer Services,0.549,-2.6381,24.0272,0.7841,False
-38,ONGC,Oil Gas & Consumable Fuels,0.5039,-3.5978,13.5571,0.0601,False
-39,POWERGRID,Power,0.5087,-5.2056,26.3475,0.7831,False
-40,RELIANCE,Oil Gas & Consumable Fuels,0.4512,-5.581,17.6155,1.1574,False
-41,MARUTI,Automobile and Auto Components,0.4835,-5.6264,14.0735,1.0002,False
-42,ASIANPAINT,Consumer Durables,0.5473,-7.1953,20.3781,0.936,False
-43,COALINDIA,Oil Gas & Consumable Fuels,0.5821,-7.4122,12.0298,0.3118,False
-44,NTPC,Power,0.5386,-8.9305,25.8082,0.7188,False
-45,NESTLEIND,Fast Moving Consumer Goods,0.5738,-10.5571,17.5688,0.6931,False
-46,TATASTEEL,Metals & Mining,0.575,-13.9601,17.7814,0.8713,False
-47,JIOFIN,Financial Services,0.5008,-14.5957,18.3918,1.3377,False
-48,SHRIRAMFIN,Financial Services,0.5441,-15.4504,24.4405,1.4507,False
-49,TMPV,Automobile and Auto Components,0.5577,-27.257,25.923,1.1738,False
-50,ADANIENT,Metals & Mining,0.5323,-28.1079,18.6635,0.9593,False
+1,ETERNAL,Consumer Services,0.4416,45.5667,34.6435,1.0964,True
+2,HCLTECH,Information Technology,0.5536,31.7844,40.3951,0.8743,True
+3,TECHM,Information Technology,0.5683,29.6564,38.7378,0.9381,True
+4,KOTAKBANK,Financial Services,0.4602,27.944,20.5803,0.8506,True
+5,TCS,Information Technology,0.5397,20.966,31.2083,0.7753,True
+6,ICICIBANK,Financial Services,0.3672,17.4101,26.689,1.1958,True
+7,EICHERMOT,Automobile and Auto Components,0.4586,16.1694,14.2703,0.8566,True
+8,SUNPHARMA,Healthcare,0.5133,14.168,30.8944,0.6207,True
+9,BSE,Financial Services,0.4828,11.1482,41.0054,0.8124,True
+10,M&M,Automobile and Auto Components,0.4329,9.5341,18.386,1.2573,True
+11,APOLLOHOSP,Healthcare,0.5269,8.8835,15.6947,0.4134,False
+12,HDFCBANK,Financial Services,0.4255,8.0286,13.7735,1.2185,False
+13,JSWSTEEL,Metals & Mining,0.4674,7.6092,21.1699,0.8736,False
+14,TITAN,Consumer Durables,0.5175,6.9307,21.9559,0.6929,False
+15,INFY,Information Technology,0.5172,6.4771,32.7093,0.969,False
+16,BAJFINANCE,Financial Services,0.4554,5.5577,23.6296,1.4958,False
+17,CIPLA,Healthcare,0.5716,5.5357,29.3423,0.5193,False
+18,BAJAJ-AUTO,Automobile and Auto Components,0.4724,5.3566,24.7546,0.841,False
+19,BHARTIARTL,Telecommunication,0.5112,4.7688,23.5846,0.9151,False
+20,ULTRACEMCO,Construction Materials,0.434,4.3498,22.1669,1.1094,False
+21,LT,Construction,0.4593,3.9563,16.6032,0.9831,False
+22,SBIN,Financial Services,0.4352,3.8418,27.89,0.9952,False
+23,TATACONSUM,Fast Moving Consumer Goods,0.4992,2.9624,25.1041,0.7108,False
+24,AXISBANK,Financial Services,0.4277,2.3319,21.2154,1.1673,False
+25,ITC,Fast Moving Consumer Goods,0.5465,2.2766,19.3985,0.9557,False
+26,HDFCLIFE,Financial Services,0.4802,2.0653,19.7776,1.1091,False
+27,BEL,Capital Goods,0.5078,-0.5036,21.7234,0.645,False
+28,DRREDDY,Healthcare,0.5855,-0.5773,30.8215,0.3772,False
+29,GRASIM,Construction Materials,0.4942,-1.1381,24.7164,1.0963,False
+30,BAJAJFINSV,Financial Services,0.4839,-1.7244,21.8989,1.1285,False
+31,SBILIFE,Financial Services,0.5088,-2.5163,17.6145,0.7866,False
+32,HINDALCO,Metals & Mining,0.4988,-2.6183,17.548,0.7894,False
+33,INDIGO,Services,0.5231,-2.6451,22.5629,1.238,False
+34,MAXHEALTH,Healthcare,0.5986,-2.6835,30.2855,0.6477,False
+35,HINDUNILVR,Fast Moving Consumer Goods,0.5319,-2.9606,19.0055,1.093,False
+36,TRENT,Consumer Services,0.5479,-3.219,23.3463,0.7689,False
+37,ADANIPORTS,Services,0.5833,-4.5614,14.4308,0.5448,False
+38,ONGC,Oil Gas & Consumable Fuels,0.4987,-4.5889,13.5534,0.0634,False
+39,POWERGRID,Power,0.4956,-5.5605,26.3556,0.7768,False
+40,RELIANCE,Oil Gas & Consumable Fuels,0.4367,-5.7307,15.6871,1.1574,False
+41,MARUTI,Automobile and Auto Components,0.4838,-6.8589,14.4339,1.0149,False
+42,COALINDIA,Oil Gas & Consumable Fuels,0.5759,-8.1437,11.4123,0.2987,False
+43,ASIANPAINT,Consumer Durables,0.5744,-9.789,18.5749,0.9417,False
+44,NTPC,Power,0.5343,-9.931,25.9299,0.7237,False
+45,NESTLEIND,Fast Moving Consumer Goods,0.5959,-10.9625,15.0222,0.7027,False
+46,JIOFIN,Financial Services,0.4898,-15.0813,16.2986,1.3351,False
+47,TATASTEEL,Metals & Mining,0.5592,-15.5912,14.8383,0.8588,False
+48,SHRIRAMFIN,Financial Services,0.5481,-17.1147,22.9942,1.4263,False
+49,TMPV,Automobile and Auto Components,0.5538,-27.8075,26.2186,1.1804,False
+50,ADANIENT,Metals & Mining,0.5345,-28.0315,19.9218,0.924,False
